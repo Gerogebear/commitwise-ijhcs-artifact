@@ -54,11 +54,37 @@ Regenerated figures are written to:
 figures/generated_from_public_data/
 ```
 
+## Verification
+
+The following checks were run from a clean local clone:
+
+```powershell
+python analysis\draw_public_source_figures.py
+python -m compileall -q analysis commitwise
+python commitwise\stage1\run_stage1_collection.py --participant P01 --session S01 --force
+python commitwise\stage1\extract_stage1_features.py --participant P01 --session S01
+python commitwise\stage1\build_stage1_training_csv.py
+python commitwise\stage2\run_stage2_collection.py --participant P01 --session S01 --force
+python commitwise\stage2\extract_stage2_features.py --participant P01 --session S01
+```
+
+The baseline C++ repository is expected to build and pass its checks:
+
+```powershell
+cmake -S tasks\baseline_repo -B build\baseline
+cmake --build build\baseline
+ctest --test-dir build\baseline --output-on-failure
+```
+
+The formal `tasks/tasks/T01`-`T10` repositories are participant task states. Some visible or quick tests are expected to fail before the participant applies the task-specific fix.
+
 ## Code Notes
 
 The prototype code is under `commitwise/`.
 
 Stage 1 trains a window-level fatigue model from physiological and keyboard features. Stage 2 uses the frozen Stage 1 model, builds an LLM evidence packet, and drives commit-time support through a post-commit UI path. Live collection requires local hardware configuration and study data that are not included in this public artifact.
+
+Formal Stage 2 prediction requires a Stage 1 model generated locally under `commitwise/artifacts/models/` or `commitwise/artifacts/stage1_xai/current/models/`. The public artifact does not include the formal trained model or formal per-session records.
 
 The manuscript text and LaTeX source are not included. This repository is intended to support the manuscript's data and code availability link.
 
