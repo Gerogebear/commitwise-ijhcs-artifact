@@ -1,0 +1,17 @@
+panel,participant_id,rows,r2,mae,macro_f1
+a_participant_summary,All,288,0.496356,1.092575,0.678023
+a_participant_summary,H01,72,0.480931,1.122186,0.761462
+a_participant_summary,H02,72,0.471234,1.10537,0.547325
+a_participant_summary,H03,72,0.413478,1.155976,0.636341
+a_participant_summary,H04,72,0.525194,0.986766,0.67617
+c_modality_ablation,Watch only,288,0.320197,1.286009,0.567004
+c_modality_ablation,Keyboard only,288,0.433011,1.210709,0.501871
+c_modality_ablation,Watch + keyboard,288,0.496356,1.092575,0.678023
+d_feature_evidence,PIS,,,0.546775,
+d_feature_evidence,DBS,,,0.441775,
+d_feature_evidence,DIK,,,0.291096,
+d_feature_evidence,DPB,,,0.285725,
+d_feature_evidence,IKM,,,0.223989,
+d_feature_evidence,DHR,,,0.217005,
+d_feature_evidence,HOM,,,0.132125,
+d_feature_evidence,PIM,,,0.092244,

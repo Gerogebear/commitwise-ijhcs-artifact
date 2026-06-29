@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local environments and secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.log
+
+# Local study data and generated artifacts
+/datasets/
+/artifacts/
+/outputs/
+/tmp/
+commitwise/datasets/
+commitwise/artifacts/
+commitwise/outputs/
+commitwise/tmp/
+
+# Restricted per-session packets
+capture.json
+feature.json
+window_model.json
+rollup.json
+llm_input.json
+llm_output.json
+evaluation.json
+post_commit_decision.json
+*capture.json
+*feature.json
+*window_model.json
+*rollup.json
+*llm_input.json
+*llm_output.json
+*evaluation.json
+*post_commit_decision.json
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

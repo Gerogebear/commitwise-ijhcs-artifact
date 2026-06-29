@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code/data artifact, please cite the associated CommitWise manuscript."
+title: "CommitWise Code and Data Artifact"
+version: "0.1.0"
+date-released: "2026-06-28"
+authors:
+  - family-names: "Liu"
+    given-names: "Zewei"
+  - family-names: "Lin"
+    given-names: "Yutong"
+  - family-names: "Guo"
+    given-names: "Kaiwen"
+  - family-names: "Zhou"
+    given-names: "Hao"
+  - family-names: "Du"
+    given-names: "Haohua"
+  - family-names: "Liu"
+    given-names: "Chao"
+preferred-citation:
+  type: article
+  title: "CommitWise: Fatigue-Aware Commit-Time Support for Programming Tasks"
+  authors:
+    - family-names: "Liu"
+      given-names: "Zewei"
+    - family-names: "Lin"
+      given-names: "Yutong"
+    - family-names: "Guo"
+      given-names: "Kaiwen"
+    - family-names: "Zhou"
+      given-names: "Hao"
+    - family-names: "Du"
+      given-names: "Haohua"
+    - family-names: "Liu"
+      given-names: "Chao"
+  journal: "International Journal of Human-Computer Studies"
+  year: 2026
+  status: "submitted"

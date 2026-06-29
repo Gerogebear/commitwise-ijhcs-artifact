@@ -1,0 +1,18 @@
+panel,value,count,share,mean,sd
+fatigue_label,awake,56,0.56,,
+fatigue_label,mild,36,0.36,,
+fatigue_label,heavy,8,0.08,,
+code_risk,low,94,0.94,,
+code_risk,medium,6,0.06,,
+final_response,PASSIVE_STATUS_TAG,92,0.92,,
+final_response,FATIGUE_AWARENESS,2,0.02,,
+final_response,CODE_QUALITY_WARNING,6,0.06,,
+developer_control,Unchanged record,89,0.89,,
+developer_control,Manual correction,9,0.09,,
+developer_control,Rejected/other,2,0.02,,
+ratings,Fatigue fit,,,5.9,0.9
+ratings,Code-risk fit,,,5.7,1.0
+ratings,Action fit,,,5.6,1.1
+ratings,Evidence fit,,,5.8,0.9
+ratings,Reasoning fit,,,5.6,1.0
+ratings,Helpfulness,,,5.4,1.1
