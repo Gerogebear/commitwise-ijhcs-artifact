@@ -20,10 +20,25 @@ venv/
 /artifacts/
 /outputs/
 /tmp/
+/build/
+/tmp_build/
 commitwise/datasets/
 commitwise/artifacts/
 commitwise/outputs/
 commitwise/tmp/
+
+# CMake/C++ build outputs
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+*.cmake
+*.a
+*.lib
+*.o
+*.obj
+*.exe
 
 # Restricted per-session packets
 capture.json
