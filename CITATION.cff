@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code/data artifact, please cite the associated CommitWise manuscript."
 title: "CommitWise Code and Data Artifact"
 version: "0.1.0"
-date-released: "2026-06-28"
+date-released: "2026-06-29"
 authors:
   - family-names: "Liu"
     given-names: "Zewei"
